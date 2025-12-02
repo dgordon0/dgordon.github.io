@@ -3,12 +3,24 @@ project:
   output-dir: docs
 
 website:
-  title: "dgordon.github.io"
+  title: "Danielle Gordon"
   navbar:
+    search: true
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - courses.qmd
+      - sidebar:projects
+
+  sidebar:
+    - id: projects
+      title: "Projects"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents:
+        - project/project1.qmd
+        - project/project2.qmd
 
 format:
   html:

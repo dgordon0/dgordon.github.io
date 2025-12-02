@@ -1,0 +1,12 @@
+---
+title: "Courses"
+format: html
+---
+
+## Current Courses
+
+-   [STAT 545: Exploratory Data Analysis](https://ubc-stat.github.io/STAT545.github.io/)
+
+-   [MICB 407: Viral Infections in Humans](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://mbim.ubc.ca/sites/default/files/MICB%20407%20-%20Viral%20Infections%20in%20Humans.pdf)
+
+## Past Courses

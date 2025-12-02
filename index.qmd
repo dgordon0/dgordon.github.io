@@ -1,11 +1,20 @@
 ---
-title: "dgordon.github.io"
+title: "Danielle Gordon"
+about:
+  template: jolla
+  image: images/me.JPG
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/dgordon0
 ---
 
-This is a Quarto website.
+**Graduate Student in Microbiology and Immunology – [Jean Lab](https://jeanlab.mbim.ubc.ca/)**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of British Columbia
 
-```{r}
-1 + 1
-```
+![](images/images.png)
+
+## Education
+
+BSc in Biology, University of British Columbia \| 2025
