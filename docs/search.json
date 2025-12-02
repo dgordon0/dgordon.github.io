@@ -39,13 +39,19 @@
     "href": "Projects/project2.html#committee",
     "title": "Master’s Thesis",
     "section": "Committee",
-    "text": "Committee"
+    "text": "Committee",
+    "crumbs": [
+      "Master's Thesis"
+    ]
   },
   {
     "objectID": "Projects/project2.html#related-talks-and-papers",
     "href": "Projects/project2.html#related-talks-and-papers",
     "title": "Master’s Thesis",
     "section": "Related Talks and Papers",
-    "text": "Related Talks and Papers"
+    "text": "Related Talks and Papers",
+    "crumbs": [
+      "Master's Thesis"
+    ]
   }
 ]

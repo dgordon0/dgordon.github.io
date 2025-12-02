@@ -19,8 +19,8 @@ website:
       background: light
       collapse-level: 2
       contents:
-        - Project/project1.qmd
-        - Project/project2.qmd
+        - Projects/project1.qmd
+        - Projects/project2.qmd
 
 format:
   html:
